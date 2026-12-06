@@ -1,0 +1,1 @@
+{"description":"Entry for the make.fun bounty What You'd Do With Your Last $100: a three-item receipt that totals exactly $100.","license":"MIT","name":"last-hundred","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
